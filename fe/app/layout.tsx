@@ -38,13 +38,15 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <section className="h-screen w-screen flex items-center justify-center">
+        <section className="">
         <SignedOut>
-        <SignUp/>
+        <SignUpButton/>
 
         </SignedOut>
         </section>
-        <UserButton/>
+        <SignedIn>
+          {children}
+        </SignedIn>
      
       </body>
     </html>
